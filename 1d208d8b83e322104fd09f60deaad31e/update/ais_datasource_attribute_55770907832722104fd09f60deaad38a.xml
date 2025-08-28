@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="ais_datasource_attribute">
+    <ais_datasource_attribute action="INSERT_OR_UPDATE">
+        <attribute display_value="index_attachments">2dd8f14753320010ffaaddeeff7b1293</attribute>
+        <datasource display_value="Collection Item Table">99770907832722104fd09f60deaad388</datasource>
+        <source>x_832846_collect_0_collection_item</source>
+        <sys_class_name>ais_datasource_attribute</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-28 09:23:42</sys_created_on>
+        <sys_id>55770907832722104fd09f60deaad38a</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Collection Tracker" source="x_832846_collect_0">1d208d8b83e322104fd09f60deaad31e</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Collection Tracker">1d208d8b83e322104fd09f60deaad31e</sys_scope>
+        <sys_update_name>ais_datasource_attribute_55770907832722104fd09f60deaad38a</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-28 09:23:42</sys_updated_on>
+        <value>false</value>
+    </ais_datasource_attribute>
+</record_update>

@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_widget">
+    <par_dashboard_widget action="DELETE">
+        <canvas display_value="">f9774907832722104fd09f60deaad3ca</canvas>
+        <component display_value="List - Simple">2b1c080881e05dc63b917044290b233f</component>
+        <component_props>{"table":"x_832846_collect_0_collection_item","fixedQuery":"","listTitle":"My Work","columns":"","query":"","groupByField":"","hideViewAll":false,"hideHighlightedValues":false,"highlightedValueConfigId":"","hideHighlightContent":false,"highlightContent":{"patterns":[],"color":""},"hideLinks":false,"wordWrap":false,"overrideWordWrapUserPref":false,"maxCharLimit":4000,"hideEmptyStateImage":false,"hidePersonalization":true,"hideDotwalk":true,"hideColumnReorder":true,"hideRowSelector":false,"hideColumnGrouping":true,"hideColumnResizing":true,"hideColumnFiltering":true,"hideColumnSorting":false,"hideHeader":false,"hideTitle":false,"hideTitleRowCount":false,"hideLastRefreshedText":false,"hideRefreshButton":false,"hideInlineEditing":true,"noDebounce":"","contextMenuActions":[]}</component_props>
+        <h>18</h>
+        <name/>
+        <stored_component/>
+        <sys_class_name>par_dashboard_widget</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-28 09:23:46</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>0a774907832722104fd09f60deaad3d2</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package display_value="Collection Tracker" source="x_832846_collect_0">1d208d8b83e322104fd09f60deaad31e</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Collection Tracker">1d208d8b83e322104fd09f60deaad31e</sys_scope>
+        <sys_update_name>par_dashboard_widget_0a774907832722104fd09f60deaad3d2</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-28 09:23:46</sys_updated_on>
+        <visualization/>
+        <w>48</w>
+        <widget_props/>
+        <x>0</x>
+        <y>12</y>
+    </par_dashboard_widget>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Collection Tracker">1d208d8b83e322104fd09f60deaad31e</application>
+        <file_path/>
+        <instance_id>1f6faecbeb734a58e9bbfddacad0cd78</instance_id>
+        <instance_name>dev286994</instance_name>
+        <name>par_dashboard_widget_0a774907832722104fd09f60deaad3d2</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_widget"><par_dashboard_widget action="INSERT_OR_UPDATE"><canvas display_value="">f9774907832722104fd09f60deaad3ca</canvas><component display_value="List - Simple">2b1c080881e05dc63b917044290b233f</component><component_props>{"table":"x_832846_collect_0_collection_item","fixedQuery":"","listTitle":"My Work","columns":"","query":"","groupByField":"","hideViewAll":false,"hideHighlightedValues":false,"highlightedValueConfigId":"","hideHighlightContent":false,"highlightContent":{"patterns":[],"color":""},"hideLinks":false,"wordWrap":false,"overrideWordWrapUserPref":false,"maxCharLimit":4000,"hideEmptyStateImage":false,"hidePersonalization":true,"hideDotwalk":true,"hideColumnReorder":true,"hideRowSelector":false,"hideColumnGrouping":true,"hideColumnResizing":true,"hideColumnFiltering":true,"hideColumnSorting":false,"hideHeader":false,"hideTitle":false,"hideTitleRowCount":false,"hideLastRefreshedText":false,"hideRefreshButton":false,"hideInlineEditing":true,"noDebounce":"","contextMenuActions":[]}</component_props><h>18</h><name/><stored_component/><sys_class_name>par_dashboard_widget</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2025-08-28 09:23:46</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>0a774907832722104fd09f60deaad3d2</sys_id><sys_mod_count>0</sys_mod_count><sys_name/><sys_overrides/><sys_package display_value="Collection Tracker" source="x_832846_collect_0">1d208d8b83e322104fd09f60deaad31e</sys_package><sys_policy/><sys_scope display_value="Collection Tracker">1d208d8b83e322104fd09f60deaad31e</sys_scope><sys_update_name>par_dashboard_widget_0a774907832722104fd09f60deaad3d2</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-08-28 09:23:46</sys_updated_on><visualization/><w>48</w><widget_props/><x>0</x><y>12</y></par_dashboard_widget></record_update>]]></payload>
+        <payload_hash>-1755028179</payload_hash>
+        <record_name/>
+        <reverted_from/>
+        <source>9d208d8b83e322104fd09f60deaad323</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-28 09:23:46</sys_created_on>
+        <sys_id>86774907832722104fd09f60deaad3d4</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>198effd852a0000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-28 09:23:46</sys_updated_on>
+        <type>PAR Dashboard Widget</type>
+        <update_guid>8a7749073b272210887ff4625fff7fd3</update_guid>
+        <update_guid_history>8a7749073b272210887ff4625fff7fd3:-1755028179</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="">4a778907832722104fd09f60deaad303</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-28 09:23:46</sys_created_on>
+        <sys_db_object display_value="" name="par_dashboard_widget">par_dashboard_widget</sys_db_object>
+        <sys_id>12b06b09c3d14a21848aa7c061fe2fb9</sys_id>
+        <sys_metadata>0a774907832722104fd09f60deaad3d2</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Collection Tracker" source="x_832846_collect_0">1d208d8b83e322104fd09f60deaad31e</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Collection Tracker">1d208d8b83e322104fd09f60deaad31e</sys_scope>
+        <sys_scope_delete display_value="">55c0e52bca8c4668ac317b319940f690</sys_scope_delete>
+        <sys_update_name>par_dashboard_widget_0a774907832722104fd09f60deaad3d2</sys_update_name>
+        <sys_update_version display_value="par_dashboard_widget_0a774907832722104fd09f60deaad3d2">86774907832722104fd09f60deaad3d4</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-28 09:23:46</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>
